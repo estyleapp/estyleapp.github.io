@@ -4,8 +4,9 @@
     {{ partial "head.html" . }}
   </head>
   <body>
+    <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
     {{ partial "header.html" . }}
-    <main class="wrap">
+    <main id="inhalt">
       {{ block "main" . }}{{ end }}
     </main>
     {{ partial "footer.html" . }}

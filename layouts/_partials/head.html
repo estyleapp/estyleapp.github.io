@@ -1,12 +1,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2c1e16">
+<meta name="color-scheme" content="light">
 <title>
   {{- if .IsHome -}}
-    {{ site.Title }}
+    EStyle. Dein Farbpass.
   {{- else if eq .Kind "404" -}}
     Seite nicht gefunden | {{ site.Title }}
   {{- else -}}
-    {{ .Title }} | {{ site.Title }}
+    {{ .Title }}
   {{- end -}}
 </title>
 {{- with or .Description site.Params.description }}

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="pass" viewBox="0 0 320 440">
+    <rect x="1.25" y="1.25" width="317.5" height="437.5" rx="28" fill="#f6f1ea" stroke="#c5a059" stroke-width="1.5"/>
+    <rect x="18" y="18" width="284" height="404" rx="16" fill="none" stroke="#e3d5c8"/>
+    <path transform="translate(120 44)" fill="#c5a059" fill-rule="evenodd" d="M40 4C46 18 52 26 76 40C52 54 46 62 40 76C34 62 28 54 4 40C28 26 34 18 40 4ZM40 18C44 28 48 34 62 40C48 46 44 52 40 62C36 52 32 46 18 40C32 34 36 28 40 18Z"/>
+    <line x1="68" y1="150" x2="252" y2="150" stroke="#e3d5c8"/>
+    <g>
+      <rect x="48" y="174" width="96" height="30" rx="4" fill="#2c1e16"/>
+      <line x1="160" y1="189" x2="232" y2="189" stroke="#726760"/>
+      <rect x="48" y="216" width="124" height="30" rx="4" fill="#4a3426"/>
+      <line x1="188" y1="231" x2="248" y2="231" stroke="#726760"/>
+      <rect x="48" y="258" width="78" height="30" rx="4" fill="#8b5e34"/>
+      <line x1="142" y1="273" x2="210" y2="273" stroke="#726760"/>
+      <rect x="48" y="300" width="140" height="30" rx="4" fill="#c5a059"/>
+      <line x1="204" y1="315" x2="256" y2="315" stroke="#726760"/>
+      <rect x="48" y="342" width="108" height="30" rx="4" fill="#e3d5c8"/>
+      <line x1="172" y1="357" x2="236" y2="357" stroke="#726760"/>
+    </g>
+    <line x1="146" y1="396" x2="174" y2="396" stroke="#c5a059" stroke-width="1.5"/>
+  </symbol>
+
+  <symbol id="spektrum" viewBox="0 0 96 96">
+    <line x1="20" y1="18" x2="20" y2="80" stroke="#e3d5c8"/>
+    <rect x="28" y="22" width="56" height="7" rx="3.5" fill="#e3d5c8"/>
+    <rect x="28" y="37" width="36" height="7" rx="3.5" fill="#c5a059"/>
+    <rect x="28" y="52" width="34" height="7" rx="3.5" fill="#8b5e34"/>
+    <rect x="28" y="67" width="22" height="7" rx="3.5" fill="#ffffff"/>
+    <circle cx="72" cy="40.5" r="4.2" fill="#2c1e16" stroke="#c5a059" stroke-width="1.25"/>
+  </symbol>
+
+  <symbol id="licht" viewBox="0 0 96 96">
+    <path d="M30 20c6-8 30-8 36 0" fill="none" stroke="#c5a059" stroke-width="1.25" stroke-linecap="round"/>
+    <rect x="33" y="24" width="30" height="56" rx="6" fill="none" stroke="#e3d5c8" stroke-width="1.35"/>
+    <rect x="38" y="31" width="20" height="36" fill="#f9f6f0"/>
+    <circle cx="48" cy="73" r="1.8" fill="#c5a059"/>
+  </symbol>
+
+  <symbol id="auswertung" viewBox="0 0 96 96">
+    <path d="M24 18h38l12 12v48H24z" fill="none" stroke="#e3d5c8" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M62 18v12h12" fill="none" stroke="#e3d5c8" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M34 44h26M34 54h32M34 64h18" fill="none" stroke="#e3d5c8" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M34 54h32" fill="none" stroke="#c5a059" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="kleidung" viewBox="0 0 48 48">
+    <rect x="9" y="12" width="30" height="24" rx="3" fill="none" stroke="#8b5e34" stroke-width="1.4"/>
+    <path d="M9 20c7 5 23 5 30 0" fill="none" stroke="#8b5e34" stroke-width="1.4" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="makeup" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="13" fill="none" stroke="#8b5e34" stroke-width="1.4"/>
+    <circle cx="24" cy="24" r="4.5" fill="#c5a059"/>
+  </symbol>
+
+  <symbol id="haare" viewBox="0 0 48 48">
+    <path d="M8 16c5 5 9 5 14 0s9-5 14 0M8 24c5 5 9 5 14 0s9-5 14 0M8 32c5 5 9 5 14 0s9-5 14 0" fill="none" stroke="#8b5e34" stroke-width="1.4" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="schmuck" viewBox="0 0 48 48">
+    <circle cx="24" cy="27" r="9" fill="none" stroke="#8b5e34" stroke-width="1.4"/>
+    <circle cx="24" cy="16.5" r="3.2" fill="#c5a059" stroke="#8b5e34" stroke-width="1.1"/>
+  </symbol>
+
+  <symbol id="paar" viewBox="0 0 48 48">
+    <rect x="8" y="16" width="18" height="18" rx="3" fill="none" stroke="#8b5e34" stroke-width="1.4"/>
+    <rect x="20" y="12" width="18" height="18" rx="3" fill="#f6f1ea" stroke="#c5a059" stroke-width="1.4"/>
+  </symbol>
+
+  <symbol id="grund" viewBox="0 0 48 48">
+    <path d="M8 18h32M8 26h22M8 34h14" fill="none" stroke="#8b5e34" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M8 26h22" fill="none" stroke="#c5a059" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="scan" viewBox="0 0 300 150">
+    <rect x="16" y="28" width="108" height="74" rx="8" fill="#2c1e16"/>
+    <rect x="28" y="40" width="84" height="50" rx="3" fill="#f9f6f0"/>
+    <rect x="44" y="52" width="52" height="26" rx="2" fill="#c5a059"/>
+    <path d="M172 22h100a8 8 0 0 1 8 8v96H196l-32-26V30a8 8 0 0 1 8-8z" fill="#f6f1ea" stroke="#8b5e34" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M196 126L164 100" fill="none" stroke="#c5a059" stroke-width="1.15"/>
+    <rect x="194" y="48" width="52" height="26" rx="2" fill="#c5a059"/>
+    <path d="M128 65h28" fill="none" stroke="#c5a059" stroke-width="1.25" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="mass" viewBox="0 0 160 160">
+    <circle cx="80" cy="80" r="56" fill="none" stroke="#c5a059" stroke-width="1.25"/>
+    <circle cx="80" cy="80" r="5" fill="#c5a059"/>
+    <path d="M80 16v16M80 128v16M16 80h16M128 80h16" fill="none" stroke="#e3d5c8" stroke-width="1.25" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="mappe" viewBox="0 0 220 160">
+    <rect x="36" y="34" width="156" height="108" rx="8" fill="#f9f6f0" stroke="#e3d5c8" stroke-width="1.2"/>
+    <rect x="22" y="18" width="168" height="118" rx="10" fill="#f6f1ea" stroke="#8b5e34" stroke-width="1.4"/>
+    <path d="M106 18v118" fill="none" stroke="#c5a059" stroke-width="1.5"/>
+    <rect x="40" y="40" width="48" height="34" rx="3" fill="#2c1e16"/>
+    <rect x="40" y="82" width="48" height="22" rx="3" fill="#c5a059"/>
+    <rect x="124" y="46" width="46" height="8" rx="2" fill="#8b5e34"/>
+    <rect x="124" y="62" width="32" height="8" rx="2" fill="#e3d5c8"/>
+    <rect x="124" y="78" width="40" height="8" rx="2" fill="#4a3426"/>
+    <rect x="124" y="94" width="24" height="8" rx="2" fill="#c5a059"/>
+  </symbol>
+
+  <symbol id="pikt-aufnehmen" viewBox="0 0 64 64">
+    <path d="M16 26V16h10M38 16h10v10M16 38v10h10M38 48h10V38" fill="none" stroke="#8b5e34" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="32" cy="32" r="8" fill="none" stroke="#c5a059" stroke-width="1.6"/>
+    <circle cx="32" cy="32" r="2.4" fill="#c5a059"/>
+  </symbol>
+
+  <symbol id="pikt-erkennen" viewBox="0 0 64 64">
+    <rect x="12" y="26" width="8" height="16" rx="2" fill="#e3d5c8"/>
+    <rect x="23" y="20" width="8" height="24" rx="4" fill="#2c1e16"/>
+    <rect x="34" y="24" width="8" height="18" rx="2" fill="#8b5e34"/>
+    <rect x="45" y="18" width="8" height="28" rx="2" fill="#c5a059"/>
+  </symbol>
+
+  <symbol id="pikt-ansehen" viewBox="0 0 64 64">
+    <path d="M14 16h16a2 2 0 0 1 2 2v28a2 2 0 0 1-2 2H14V16z" fill="none" stroke="#8b5e34" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M34 16h16a2 2 0 0 1 2 2v28a2 2 0 0 1-2 2H34V16z" fill="none" stroke="#c5a059" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M18 26h8M18 32h6M18 38h8" fill="none" stroke="#8b5e34" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M38 32h10" fill="none" stroke="#c5a059" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="aufnehmen" viewBox="0 0 220 150">
+    <rect x="16" y="16" width="112" height="118" rx="8" fill="#f9f6f0" stroke="#c5a059" stroke-width="1.35"/>
+    <rect x="28" y="28" width="88" height="72" rx="2" fill="#c5a059" fill-opacity="0.45"/>
+    <rect x="108" y="46" width="92" height="88" rx="10" fill="#2c1e16"/>
+    <rect x="118" y="56" width="72" height="52" rx="3" fill="#f6f1ea"/>
+    <rect x="136" y="68" width="36" height="22" rx="2" fill="#c5a059"/>
+    <circle cx="154" cy="120" r="3.2" fill="#c5a059"/>
+  </symbol>
+
+  <symbol id="erkennen" viewBox="0 0 220 150">
+    <rect x="14" y="22" width="192" height="106" rx="12" fill="none" stroke="#e3d5c8" stroke-width="1.3"/>
+    <rect x="32" y="46" width="34" height="58" rx="6" fill="#e3d5c8"/>
+    <rect x="74" y="46" width="34" height="58" rx="17" fill="#2c1e16"/>
+    <rect x="116" y="46" width="34" height="58" rx="6" fill="#8b5e34"/>
+    <rect x="158" y="46" width="34" height="58" rx="6" fill="#c5a059"/>
+  </symbol>
+
+  <symbol id="ansehen" viewBox="0 0 220 150">
+    <rect x="12" y="28" width="96" height="104" rx="6" fill="#f6f1ea" stroke="#8b5e34" stroke-width="1.35"/>
+    <rect x="112" y="28" width="96" height="104" rx="6" fill="#f9f6f0" stroke="#c5a059" stroke-width="1.35"/>
+    <rect x="26" y="44" width="52" height="16" rx="3" fill="#2c1e16"/>
+    <rect x="26" y="68" width="38" height="16" rx="3" fill="#c5a059"/>
+    <rect x="26" y="92" width="58" height="16" rx="3" fill="#8b5e34"/>
+    <path d="M128 52h62M128 70h46M128 88h34" fill="none" stroke="#726760" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M128 70h46" fill="none" stroke="#c5a059" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="stoff" viewBox="0 0 160 120">
+    <path d="M42 18H128a8 8 0 0 1 8 8V98H66L34 74V26a8 8 0 0 1 8-8z" fill="#f6f1ea" stroke="#8b5e34" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M66 98L34 74" fill="none" stroke="#c5a059" stroke-width="1.2"/>
+    <rect x="52" y="36" width="56" height="30" rx="3" fill="#c5a059"/>
+  </symbol>
+
+  <symbol id="sprache" viewBox="0 0 160 120">
+    <rect x="16" y="14" width="92" height="52" rx="6" fill="#c5a059"/>
+    <path d="M16 84h108" fill="none" stroke="#8b5e34" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M16 100h64" fill="none" stroke="#c5a059" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="lichter" viewBox="0 0 180 140">
+    <g transform="rotate(-9 78 72)">
+      <rect x="18" y="28" width="92" height="84" rx="8" fill="#f6f1ea" stroke="#e3d5c8" stroke-width="1.3"/>
+      <rect x="32" y="44" width="40" height="26" rx="3" fill="#e3d5c8"/>
+    </g>
+    <g transform="rotate(8 108 70)">
+      <rect x="62" y="24" width="96" height="88" rx="8" fill="#f9f6f0" stroke="#8b5e34" stroke-width="1.35"/>
+      <rect x="78" y="42" width="44" height="28" rx="3" fill="#c5a059"/>
+    </g>
+  </symbol>
+
+  <symbol id="reihe" viewBox="0 0 336 40">
+    <rect x="0" y="8" width="44" height="24" rx="4" fill="#2c1e16"/>
+    <rect x="52" y="8" width="58" height="24" rx="4" fill="#4a3426"/>
+    <rect x="118" y="8" width="36" height="24" rx="4" fill="#8b5e34"/>
+    <rect x="162" y="8" width="70" height="24" rx="4" fill="#c5a059"/>
+    <rect x="240" y="8" width="42" height="24" rx="4" fill="#e3d5c8"/>
+    <rect x="290" y="8" width="46" height="24" rx="4" fill="#f9f6f0" stroke="#c5a059" stroke-width="1.2"/>
+  </symbol>
+
+  <symbol id="reihe-dunkel" viewBox="0 0 336 56">
+    <rect width="336" height="56" rx="12" fill="#f6f1ea"/>
+    <rect x="16" y="16" width="40" height="24" rx="4" fill="#2c1e16"/>
+    <rect x="64" y="16" width="52" height="24" rx="4" fill="#4a3426"/>
+    <rect x="124" y="16" width="32" height="24" rx="4" fill="#8b5e34"/>
+    <rect x="164" y="16" width="64" height="24" rx="4" fill="#c5a059"/>
+    <rect x="236" y="16" width="36" height="24" rx="4" fill="#e3d5c8"/>
+    <rect x="280" y="16" width="40" height="24" rx="4" fill="#ffffff" stroke="#c5a059" stroke-width="1.2"/>
+  </symbol>
+</svg>

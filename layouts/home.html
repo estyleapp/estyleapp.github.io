@@ -1,4 +1,66 @@
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
-  {{ .Content }}
+  <section class="held dunkel" aria-labelledby="titel">
+    <div class="held-text">
+      <img class="held-zeichen" src="{{ "estyle-logo.png" | relURL }}" alt="" width="88" height="88">
+      <h1 id="titel">Dein Farbpass.
+        <span class="held-zeile">Die individuellste Lösung.</span>
+      </h1>
+      <p class="einleitung">
+        EStyle erkennt und erklärt dir <em>deine</em> Farben und unterstreicht deine <em>Individualität</em>.
+      </p>
+      <a class="haupt-hell gross" href="{{ site.Params.appURL }}">Ausprobieren</a>
+      <div class="linie" aria-hidden="true"></div>
+    </div>
+    <img class="held-bild" src="{{ "bilder/elina.png" | relURL }}" alt="Elina hält ihren EStyle Farbpass auf einem iPad." width="611" height="819">
+  </section>
+
+  <section class="karte vergleich" id="vergleich" aria-labelledby="warum-titel">
+    <p class="kicker">Warum EStyle</p>
+    <h2 id="warum-titel">Drei Wege, und dein Farbpass.</h2>
+    <ol class="saeulen">
+      <li>
+        <h3>Besser als ChatGPT</h3>
+        <p>Ein Chat antwortet aus dem Gespräch. EStyle misst dein Foto. Die Grundlage ist die Farbpass-Methode: Porträt, vier Stellen als Farbspektrum, und das stilistische Fachwissen daraus. Was das Foto nicht trägt, bleibt offen.</p>
+      </li>
+      <li>
+        <h3>Besser als eine Stilberatung</h3>
+        <p>Du brauchst keinen Termin. Die App lädst du herunter, machst ein Foto, und dein Farbpass ist da. Er bleibt bei dir, bei jedem Einkauf.</p>
+      </li>
+      <li>
+        <h3>Besser als aktuelle Farbtests</h3>
+        <p>Viele Tests enden bei einem Farbtyp. EStyle hält die Aufnahme fest: Tageslicht, ohne Make-up, auf Wunsch das EStyle Lichtfoto. Die Farberkennung liegt auf dem Stand der Forschung. Ein Merkmal entscheidet nie allein.</p>
+      </li>
+    </ol>
+  </section>
+
+  <figure class="foto">
+    <img src="{{ "bilder/strick.jpg" | relURL }}" alt="Drei gefaltete Strickteile in Sand, Camel und Taupe." width="1600" height="980">
+    <figcaption>
+      Die größeren Teile tragen die ruhigen Töne.
+      <a href="{{ "themen/kleidung/" | relURL }}">Zur Kleidung</a>
+      <span class="nachweis">Foto: Anna Khomutova, Pexels</span>
+    </figcaption>
+  </figure>
+
+  <section class="karte themen" id="themen" aria-labelledby="themen-titel">
+    <p class="kicker">Vertiefen</p>
+    <h2 id="themen-titel">Die Methode, in Ruhe gelesen.</h2>
+    <p>Zehn Themen aus der Farbpass-Methode. Jedes erklärt, worauf dein Farbpass beruht.</p>
+    <ul class="themen-liste">
+      {{ range (site.GetPage "themen").Pages.ByWeight }}
+        <li>
+          <a href="{{ .RelPermalink }}">
+            <h3>{{ strings.TrimRight "." .Title }}</h3>
+            <p>{{ .Params.card }}</p>
+          </a>
+        </li>
+      {{ end }}
+    </ul>
+  </section>
+
+  <section class="schluss dunkel" aria-labelledby="schluss-titel">
+    <p class="kicker">Dein Farbpass</p>
+    <h2 id="schluss-titel">Fang mit einer Aufnahme an.</h2>
+    <a class="haupt-hell gross" href="{{ site.Params.appURL }}">Ausprobieren</a>
+  </section>
 {{ end }}

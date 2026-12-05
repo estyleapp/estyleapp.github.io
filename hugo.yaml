@@ -1,7 +1,7 @@
 baseURL: https://eskyna.de/
 defaultContentLanguage: de
 locale: de-DE
-title: Eskyna
+title: EStyle
 timeZone: Europe/Berlin
 enableRobotsTXT: true
 taxonomies: {}
@@ -11,10 +11,23 @@ caches:
     dir: :cacheDir/images
 
 params:
-  description: EStyle, denn du bist einzigartig!
+  description: "EStyle. Die individuellste Farbberatung: Farberkennung, EStyle Lichtfoto und Auswertung. Dein persönlicher Farbpass von ESKYNA."
+  appURL: http://127.0.0.1:8765/
 
 menus:
   main:
-    - name: Start
-      pageRef: /
+    - name: Warum EStyle
+      pageRef: /themen/rationale
       weight: 10
+    - name: Farberkennung
+      pageRef: /themen/gemessen
+      weight: 20
+    - name: Lichtfoto
+      pageRef: /themen/licht
+      weight: 30
+    - name: Auswertung
+      pageRef: /themen/farblogik
+      weight: 40
+    - name: Vertiefen
+      url: /#themen
+      weight: 50

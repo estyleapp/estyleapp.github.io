@@ -1,77 +1,873 @@
+/* Homepage im ESKYNA-Designsystem (estyle_vision/color_pass/design.py). */
+
 :root {
-  color-scheme: light dark;
-  --text: #1c1917;
-  --muted: #57534e;
-  --bg: #fafaf9;
-  --line: #e7e5e4;
-  --accent: #9f1239;
+  --alabaster: #f9f6f0;
+  --sand: #e3d5c8;
+  --wash: #f6f1ea;
+  --gold: #c5a059;
+  --cocoa: #8b5e34;
+  --espresso: #2c1e16;
+  --deep-cocoa: #4a3426;
+  --weiss: #ffffff;
+  --text-leise: #726760;
+  --schatten: 0 1px 2px rgba(44, 30, 22, 0.05), 0 18px 40px -18px rgba(44, 30, 22, 0.22);
+  --schatten-tief: 0 30px 60px -30px rgba(44, 30, 22, 0.75);
+  --schatten-leicht: 0 1px 2px rgba(44, 30, 22, 0.08), 0 4px 12px -6px rgba(44, 30, 22, 0.32);
+  --rund-gross: 28px;
+  --rund: 22px;
+  --rund-mittel: 16px;
+  --rund-klein: 10px;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, ui-serif, serif;
+  --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --rand: max(1.25rem, env(safe-area-inset-left));
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #fafaf9;
-    --muted: #a8a29e;
-    --bg: #1c1917;
-    --line: #44403c;
-    --accent: #fb7185;
-  }
-}
-
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
-  line-height: 1.5;
-  color: var(--text);
-  background: var(--bg);
+  min-height: 100vh;
+  font: 400 1.0625rem/1.7 var(--sans);
+  color: var(--espresso);
+  background: var(--alabaster);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--sand);
+  color: var(--espresso);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(3.6rem, 9vw, 6.6rem);
+}
+
+h2 {
+  max-width: 16ch;
+  font-size: clamp(2rem, 4.2vw, 3.1rem);
+}
+
+h3 {
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+}
+
+p {
+  margin: 0;
 }
 
 a {
-  color: var(--accent);
-}
-
-.wrap {
-  width: min(42rem, calc(100% - 2rem));
-  margin-inline: auto;
-}
-
-.site-header,
-.site-footer {
-  border-color: var(--line);
-  border-style: solid;
-}
-
-.site-header {
-  border-bottom-width: 1px;
-}
-
-.site-footer {
-  border-top-width: 1px;
-  color: var(--muted);
-}
-
-.site-header .wrap,
-.site-footer .wrap {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-block: 1rem;
-}
-
-.brand {
   color: inherit;
-  font-weight: 650;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.sprung {
+  position: absolute;
+  left: var(--rand);
+  top: 0.6rem;
+  transform: translateY(-140%);
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--espresso);
+  font-weight: 500;
   text-decoration: none;
 }
 
-nav a {
-  margin-left: 1rem;
+.sprung:focus {
+  transform: none;
+}
+
+.kopf {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  padding: 0.85rem var(--rand);
+  border-bottom: 1px solid rgba(197, 160, 89, 0.35);
+}
+
+.marke {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.marke img,
+.held-zeichen {
+  mix-blend-mode: lighten;
+}
+
+.marke img {
+  align-self: center;
+  width: 2.1rem;
+  height: 2.1rem;
+}
+
+.marke-name {
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  letter-spacing: -0.03em;
+}
+
+.marke-zusatz {
+  color: var(--sand);
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.navi {
+  display: flex;
+  gap: 1.6rem;
+  margin-left: auto;
+}
+
+.dunkel .navi a {
+  color: var(--sand);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.dunkel .navi a:hover {
+  color: var(--gold);
+}
+
+.dunkel {
+  background: var(--espresso);
+  color: var(--weiss);
+}
+
+.dunkel .kicker,
+.dunkel .triade,
+.dunkel .held-zeile,
+.dunkel .claim {
+  color: var(--gold);
+}
+
+.dunkel .leise,
+.dunkel .einleitung,
+.dunkel .saeulen p:last-child {
+  color: var(--sand);
+}
+
+.kicker {
+  margin: 0 0 0.85rem;
+  color: var(--cocoa);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.haupt-hell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.15rem;
+  padding: 0.75rem 1.7rem;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--espresso);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.kopf .haupt-hell {
+  min-height: 2.4rem;
+  padding: 0.4rem 1rem;
+  background: transparent;
+  color: var(--gold);
+}
+
+.haupt-hell.gross {
+  min-height: 3.35rem;
+  padding: 0.9rem 1.9rem;
+}
+
+.held {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  justify-items: center;
+  gap: 3rem;
+  min-height: 100vh;
+  padding: 6.5rem var(--rand) 4.5rem;
+  background-image: radial-gradient(70% 55% at 50% 18%, rgba(197, 160, 89, 0.2), rgba(197, 160, 89, 0) 68%);
+}
+
+.held-text {
+  display: grid;
+  width: min(38rem, 100%);
+  min-width: 0;
+  justify-items: center;
+  text-align: center;
+}
+
+.held-text > * {
+  min-width: 0;
+}
+
+.held-zeichen {
+  width: 4.6rem;
+  height: 4.6rem;
+  margin-bottom: 1.8rem;
+}
+
+.held h1 {
+  max-width: 11ch;
+}
+
+.dunkel .triade {
+  max-width: 26rem;
+  margin: 0 0 1.1rem;
+  font-size: 0.72rem;
+  line-height: 1.7;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.held-zeile {
+  display: block;
+  margin-top: 0.55rem;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 0.46em;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.einleitung {
+  max-width: 34rem;
+  margin: 1.6rem 0 2.1rem;
+  font-size: 1.2rem;
+  line-height: 1.65;
+}
+
+.linie {
+  width: 3.5rem;
+  height: 1px;
+  margin-top: 2.6rem;
+  background: var(--gold);
+}
+
+.pass,
+.zeichen,
+.scan,
+.mass,
+.mappe,
+.szene,
+.reihe,
+.piktogramm {
+  display: block;
+}
+
+.pass {
+  width: min(17rem, 78vw);
+  height: auto;
+}
+
+.held-bild {
+  display: block;
+  width: min(20rem, 86vw);
+  height: auto;
+  justify-self: center;
 }
 
 main {
-  padding-block: 2.5rem 4rem;
+  display: grid;
+  gap: 0;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 var(--rand) 0;
+}
+
+.held,
+.schluss {
+  max-width: none;
+  margin-inline: calc(50% - 50vw);
+  padding-inline: max(var(--rand), calc(50vw - 36rem));
+}
+
+.karte,
+.schluss,
+.held {
+  scroll-margin-top: 4.2rem;
+}
+
+.foto {
+  margin: 0;
+  margin-inline: calc(50% - 50vw);
+}
+
+.foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.foto figcaption {
+  margin: 0;
+  padding: 0.9rem max(var(--rand), calc(50vw - 36rem)) 0;
+  color: var(--text-leise);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.foto figcaption a {
+  margin-left: 0.55rem;
+  color: var(--cocoa);
+}
+
+.nachweis {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.thema .foto {
+  margin-inline: 0;
+  margin-top: 1.2rem;
+}
+
+.thema .foto img {
+  width: min(22rem, 100%);
+}
+
+.thema .foto figcaption {
+  max-width: 22rem;
+  padding: 0.7rem 0 0;
+}
+
+.karte {
+  padding: clamp(4.2rem, 8vw, 6.5rem) 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.karte:not(.dunkel) {
+  border-top: 1px solid var(--sand);
+}
+
+.karte:not(.dunkel) > p:not(.kicker) {
+  max-width: 34rem;
+  color: var(--text-leise);
+  font-family: var(--serif);
+  font-size: 1.28rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+
+.karte.dunkel {
+  margin-inline: calc(50% - 50vw);
+  padding: clamp(3.2rem, 7vw, 5rem) max(var(--rand), calc(50vw - 36rem));
+  border-radius: 0;
+  background-color: var(--espresso);
+  color: var(--weiss);
+  box-shadow: none;
+}
+
+.versprechen {
+  background-color: var(--deep-cocoa);
+  background-image: radial-gradient(80% 70% at 100% 0%, rgba(197, 160, 89, 0.16), rgba(197, 160, 89, 0) 58%);
+}
+
+.versprechen h2,
+.ehrlich h2,
+.schluss h2,
+.ruhe h2,
+.inhalt h2,
+.alltag h2,
+.weg h2 {
+  max-width: 18ch;
+}
+
+.lead {
+  max-width: 28rem;
+  margin: 1.1rem 0 3rem;
+  font-family: var(--serif);
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.saeulen,
+.punkte,
+.felder,
+.schritte {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.saeulen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.vergleich .saeulen {
+  margin-top: 2.6rem;
+}
+
+.saeulen li + li {
+  padding-left: 1.8rem;
+  border-left: 1px solid rgba(197, 160, 89, 0.35);
+}
+
+.saeulen h3,
+.punkte h3,
+.felder h3 {
+  margin-bottom: 0.7rem;
+}
+
+.dunkel .claim {
+  margin: 0 0 0.7rem;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.felder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 3.5rem;
+  margin-top: 2.2rem;
+}
+
+.felder li {
+  padding: 1.15rem 0 1.25rem;
+  border-top: 1px solid var(--sand);
+}
+
+.felder p,
+.punkte p,
+.ruhe p,
+.schritte span {
+  max-width: 36rem;
+  color: var(--text-leise);
+  line-height: 1.6;
+}
+
+.punkte {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.6rem;
+}
+
+.punkte li {
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--sand);
+}
+
+.zeichen {
+  margin-bottom: 1.15rem;
+}
+
+.saeulen .zeichen {
+  width: 4.25rem;
+  height: 4.25rem;
+  margin-bottom: 1.4rem;
+}
+
+.punkte .zeichen {
+  width: min(11rem, 100%);
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.schritte .piktogramm {
+  width: 3.6rem;
+  height: 3.6rem;
+  margin: 0.15rem 0 0.85rem;
+}
+
+.reihe {
+  width: min(26rem, 100%);
+  height: auto;
+  margin-top: 2rem;
+}
+
+.schluss .reihe {
+  margin: 0.2rem 0 0.35rem;
+}
+
+.schritte strong {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+}
+
+.alltag-kopf {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem 3rem;
+  align-items: end;
+}
+
+.scan {
+  width: min(17.5rem, 100%);
+  height: auto;
+}
+
+.ehrlich {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.4rem 3rem;
+  align-items: center;
+}
+
+.mass {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 8.5rem;
+  height: 8.5rem;
+}
+
+.ruhe {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem;
+  align-items: center;
+}
+
+.mappe {
+  width: min(13rem, 46vw);
+  height: auto;
+}
+
+.ehrlich > div,
+.ehrlich .leise {
+  grid-column: 1;
+}
+
+.ehrlich .leise {
+  max-width: 34rem;
+  font-family: var(--serif);
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  line-height: 1.4;
+}
+
+.schritte {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.8rem;
+  counter-reset: weg;
+}
+
+.schritte li {
+  display: grid;
+  gap: 0.55rem;
+  align-content: start;
+}
+
+.schritte li::before {
+  counter-increment: weg;
+  content: counter(weg, decimal-leading-zero);
+  color: var(--cocoa);
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  letter-spacing: 0.14em;
+}
+
+.ruhe p {
+  max-width: 36rem;
+  margin-top: 1.1rem;
+  font-size: 1.15rem;
+}
+
+.schluss {
+  display: grid;
+  justify-items: center;
+  gap: 0.9rem;
+  padding-top: clamp(4.5rem, 9vw, 7rem);
+  padding-bottom: clamp(4.5rem, 9vw, 7rem);
+  text-align: center;
+}
+
+.schluss h2 {
+  max-width: 12ch;
+}
+
+.schluss .leise {
+  max-width: 26rem;
+  margin-bottom: 0.6rem;
+}
+
+.schluss .held-zeichen {
+  width: 3.6rem;
+  height: 3.6rem;
+  margin: 0 0 0.4rem;
+}
+
+.themen-liste {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  counter-reset: thema;
+}
+
+.themen-liste a {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr;
+  column-gap: 0.8rem;
+  row-gap: 0.3rem;
+  align-items: baseline;
+  padding: 1.15rem 0 1.25rem;
+  border-top: 1px solid var(--sand);
+  text-decoration: none;
+}
+
+.themen-liste a::before {
+  grid-row: 1 / span 2;
+  counter-increment: thema;
+  content: counter(thema, decimal-leading-zero);
+  color: var(--cocoa);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  letter-spacing: 0.12em;
+}
+
+.themen-liste li:last-child a {
+  border-bottom: 1px solid var(--sand);
+}
+
+.themen-liste h3,
+.themen-liste p {
+  grid-column: 2;
+}
+
+.themen-liste h3 {
+  font-size: clamp(1.4rem, 2vw, 1.7rem);
+}
+
+.themen-liste p {
+  max-width: 38rem;
+  color: var(--text-leise);
+}
+
+.themen-liste a:hover h3 {
+  color: var(--cocoa);
+}
+
+.thema {
+  max-width: 40rem;
+  padding: clamp(3.2rem, 8vw, 5.5rem) 0 clamp(4rem, 8vw, 6rem);
+}
+
+.thema h1 {
+  max-width: 14ch;
+  font-size: clamp(2.7rem, 6vw, 4.2rem);
+}
+
+.thema .bild {
+  width: min(16rem, 100%);
+  height: auto;
+  margin: 1.6rem 0 0.4rem;
+}
+
+.thema .pass {
+  width: min(11rem, 100%);
+}
+
+.bildreihe {
+  display: flex;
+  gap: 1.4rem;
+  margin: 1.6rem 0 0.4rem;
+}
+
+.bildreihe svg {
+  width: 3.4rem;
+  height: 3.4rem;
+}
+
+.thema h2 {
+  max-width: 22ch;
+  margin-top: 2.5rem;
+  margin-bottom: 0.7rem;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+}
+
+.thema p + p {
+  margin-top: 0.8rem;
+}
+
+.thema .schritte {
+  margin: 2rem 0 0.4rem;
+}
+
+.thema .einleitung {
+  margin-top: 1.2rem;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--cocoa);
+}
+
+.thema h2::before {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 1px;
+  margin-bottom: 0.75rem;
+  background: var(--gold);
+}
+
+.weiter {
+  margin-top: 2.4rem;
+}
+
+.weiter a {
+  color: var(--cocoa);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.thema .haupt-hell {
+  margin-top: 1.4rem;
+}
+
+.fuss {
+  padding: 1.4rem var(--rand) 2rem;
+  border-top: 1px solid var(--sand);
+  color: var(--text-leise);
+  text-align: center;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cocoa);
+  outline-offset: 3px;
+}
+
+.dunkel :focus-visible {
+  outline-color: var(--gold);
+}
+
+@media (min-width: 900px) {
+  .themen-liste {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+  }
+
+  .themen-liste li:nth-child(2) a {
+    border-top: 1px solid var(--sand);
+  }
+
+  .themen-liste li:nth-last-child(2) a {
+    border-bottom: 1px solid var(--sand);
+  }
+}
+
+@media (min-width: 960px) {
+  .held {
+    grid-template-columns: minmax(0, 1.15fr) minmax(15rem, 0.85fr);
+    align-items: center;
+    justify-items: stretch;
+    gap: 4.5rem;
+    padding-bottom: 5rem;
+  }
+
+  .held-text {
+    justify-items: start;
+    max-width: 38rem;
+    text-align: left;
+  }
+
+  .pass {
+    justify-self: end;
+    width: min(19rem, 100%);
+  }
+
+  .held-bild {
+    justify-self: end;
+    width: min(28rem, 100%);
+  }
+}
+
+@media (max-width: 860px) {
+  .saeulen,
+  .felder,
+  .punkte,
+  .schritte,
+  .ehrlich,
+  .alltag-kopf,
+  .ruhe {
+    grid-template-columns: 1fr;
+  }
+
+  .mass {
+    grid-column: auto;
+    grid-row: auto;
+    order: -1;
+  }
+
+  .saeulen li + li {
+    padding: 1.6rem 0 0;
+    border-left: 0;
+    border-top: 1px solid rgba(197, 160, 89, 0.35);
+  }
+
+  .navi,
+  .marke-zusatz {
+    display: none;
+  }
+
+  .held {
+    min-height: 0;
+    padding-top: 4.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

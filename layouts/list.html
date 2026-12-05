@@ -1,11 +1,17 @@
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
-  {{ .Content }}
-  {{ if .Pages }}
-    <ul>
-      {{ range .Pages }}
-        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  <article class="thema">
+    <p class="kicker">Vertiefen</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}{{ . }}{{ end }}
+    <ul class="themen-liste">
+      {{ range .Pages.ByWeight }}
+        <li>
+          <a href="{{ .RelPermalink }}">
+            <h3>{{ strings.TrimRight "." .Title }}</h3>
+            <p>{{ .Params.card }}</p>
+          </a>
+        </li>
       {{ end }}
     </ul>
-  {{ end }}
+  </article>
 {{ end }}

@@ -1,6 +1,12 @@
 {{ define "main" }}
-  <article>
+  <article class="thema">
+    <p class="kicker">{{ .Params.kicker }}</p>
     <h1>{{ .Title }}</h1>
+    <p class="einleitung">{{ .Params.lead | safeHTML }}</p>
     {{ .Content }}
+    {{ with .Params.next }}
+      <p class="weiter"><a href="{{ with site.GetPage . }}{{ .RelPermalink }}{{ else }}{{ . | relURL }}{{ end }}">{{ $.Params.nextLabel }}</a></p>
+    {{ end }}
+    <a class="haupt-hell" href="{{ site.Params.appURL }}">Ausprobieren</a>
   </article>
 {{ end }}

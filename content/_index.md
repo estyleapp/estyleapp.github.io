@@ -1,6 +1,4 @@
 ---
-title: Eskyna
-description: EStyle, denn du bist einzigartig!
+title: Dein Farbpass.
+description: "EStyle. Die individuellste Farbberatung: Farberkennung, EStyle Lichtfoto und Auswertung. Dein persönlicher Farbpass von ESKYNA."
 ---
-
-EStyle, denn du bist einzigartig!

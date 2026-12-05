@@ -1,10 +1,17 @@
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="{{ "/" | relURL }}">{{ site.Title }}</a>
-    <nav aria-label="Hauptnavigation">
+<header class="kopf dunkel">
+  <a class="marke" href="{{ if .IsHome }}#inhalt{{ else }}{{ "/" | relURL }}{{ end }}" aria-label="{{ if .IsHome }}EStyle, zum Anfang{{ else }}EStyle, zur Startseite{{ end }}">
+    <img src="{{ "estyle-logo.png" | relURL }}" alt="" width="40" height="40">
+    <span class="marke-name">EStyle</span>
+    <span class="marke-zusatz">by ESKYNA</span>
+  </a>
+  <nav class="navi" aria-label="Auf dieser Seite">
+    {{ if .IsHome }}
       {{ range site.Menus.main }}
-        <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        <a href="{{ .URL }}">{{ .Name }}</a>
       {{ end }}
-    </nav>
-  </div>
+    {{ else }}
+      <a href="{{ "/#themen" | relURL }}">Themen</a>
+    {{ end }}
+  </nav>
+  <a class="haupt-hell klein" href="{{ site.Params.appURL }}">Ausprobieren</a>
 </header>
