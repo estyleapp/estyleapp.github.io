@@ -1,0 +1,10 @@
+# Hugo output
+/public/
+/resources/_gen/
+/assets/jsconfig.json
+hugo_stats.json
+.hugo_build.lock
+
+# Local tooling
+node_modules/
+.DS_Store

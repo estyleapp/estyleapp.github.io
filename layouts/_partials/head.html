@@ -1,0 +1,21 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>
+  {{- if .IsHome -}}
+    {{ site.Title }}
+  {{- else if eq .Kind "404" -}}
+    Seite nicht gefunden | {{ site.Title }}
+  {{- else -}}
+    {{ .Title }} | {{ site.Title }}
+  {{- end -}}
+</title>
+{{- with or .Description site.Params.description }}
+  <meta name="description" content="{{ . }}">
+{{- end }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{ with resources.Get "css/main.css" }}
+  {{ with . | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+  {{ end }}
+{{ end }}
+{{ hugo.Generator }}
