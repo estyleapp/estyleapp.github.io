@@ -12,7 +12,7 @@ caches:
 
 params:
   description: "EStyle. Die individuellste Farbberatung: Farberkennung, EStyle Lichtfoto und Auswertung. Dein persönlicher Farbpass von ESKYNA."
-  appURL: http://127.0.0.1:8765/
+  appURL: /app
 
 menus:
   main:
