@@ -8,6 +8,8 @@ weight: 30
 next: "themen/licht"
 nextLabel: "Weiter: Licht und Aufnahmen"
 ---
+
+{{< raw >}}
 <svg class="bild" viewBox="0 0 220 150" aria-hidden="true"><use href="/grafiken.svg#erkennen"/></svg>
 
         <h2>Ein Farbspektrum.</h2>
@@ -38,3 +40,4 @@ nextLabel: "Weiter: Licht und Aufnahmen"
         <h2>Warum das individuell ist.</h2>
         <p>Ein Mittelwert würde die Stelle auf einen Ton glätten. Das Farbspektrum behält die Anteile. Die Farblogik setzt die Stellen zueinander. Das Spektrum zeigt die Stelle und ersetzt die Herleitung nicht.</p>
         <p>Individualität heißt hier etwas Bestimmtes: deine Töne, ihre Anteile und deine Spanne. Kein Typ ersetzt das.</p>
+{{< /raw >}}

@@ -8,6 +8,8 @@ weight: 50
 next: "themen/kleidung"
 nextLabel: "Weiter: Kleidung aus deinem Farbpass"
 ---
+
+{{< raw >}}
 <svg class="bild" viewBox="0 0 220 150" aria-hidden="true"><use href="/grafiken.svg#ansehen"/></svg>
 
         <h2>Temperatur.</h2>
@@ -26,3 +28,4 @@ nextLabel: "Weiter: Kleidung aus deinem Farbpass"
         <h2>Eine Farbe, die nicht vorn liegt.</h2>
         <p>Eine Farbe, die nicht nah am Gesicht liegt, ist damit nicht ausgeschlossen. Du kannst sie weiter weg vom Gesicht tragen oder mit einer Farbe aus deinem Farbpass kombinieren.</p>
         <p>Der Farbpass schränkt dich nicht ein. Er macht die Entscheidung nachvollziehbar. Wenn du eine Farbe liebst, zeigt er dir, wie du sie mit deinen Farben zusammen trägst.</p>
+{{< /raw >}}

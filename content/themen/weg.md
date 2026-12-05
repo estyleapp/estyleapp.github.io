@@ -8,6 +8,8 @@ weight: 100
 next: "/#themen"
 nextLabel: "Zurück zu den Themen"
 ---
+
+{{< raw >}}
 <ol class="schritte">
           <li>
             <svg class="piktogramm" viewBox="0 0 64 64" aria-hidden="true"><use href="/grafiken.svg#pikt-aufnehmen"/></svg>
@@ -37,3 +39,4 @@ nextLabel: "Zurück zu den Themen"
         <h2>Ansehen und anwenden.</h2>
         <p>Du blätterst Kraftfarben, Alltag und Vorsicht, die drei Looks, Haarfarben, Schmuck und Kombinationen. Unter jeder Farbe liest du, warum sie passt.</p>
         <p>Mit Farbe scannen prüfst du einen Stoff. Bildschirme zeigen dieselbe Farbe verschieden. Kamerafarben bleiben eine Annäherung.</p>
+{{< /raw >}}

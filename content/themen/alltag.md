@@ -8,6 +8,8 @@ weight: 80
 next: "themen/vertrauen"
 nextLabel: "Weiter: Was offen bleibt"
 ---
+
+{{< raw >}}
 <svg class="bild" viewBox="0 0 300 150" aria-hidden="true"><use href="/grafiken.svg#scan"/></svg>
 
         <h2>Der Bildschirm.</h2>
@@ -22,3 +24,4 @@ nextLabel: "Weiter: Was offen bleibt"
 
         <h2>Kombinieren.</h2>
         <p>Der Farbpass zeigt Paare aus deinen eigenen Farben. So siehst du, welche Farbe nach vorn darf und welche eine andere stützt. Eine Farbe, die du schon besitzt, lässt sich so an deine Farben anschließen.</p>
+{{< /raw >}}

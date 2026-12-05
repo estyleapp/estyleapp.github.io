@@ -8,6 +8,8 @@ weight: 10
 next: "themen/gemessen"
 nextLabel: "Weiter: Was gemessen wird"
 ---
+
+{{< raw >}}
 <svg class="bild pass" viewBox="0 0 320 440" aria-hidden="true"><use href="/grafiken.svg#pass"/></svg>
 
         <h2>Nicht bei einem Typ.</h2>
@@ -22,3 +24,4 @@ nextLabel: "Weiter: Was gemessen wird"
 
         <h2>Du entscheidest.</h2>
         <p>Der Farbpass nennt die Farben, die näher an deiner Farbigkeit liegen, und den Grund dazu. Du wählst, was du trägst, für Kleidung, Make-up, Haare und Schmuck.</p>
+{{< /raw >}}

@@ -8,6 +8,8 @@ weight: 70
 next: "themen/alltag"
 nextLabel: "Weiter: Farbe im Alltag"
 ---
+
+{{< raw >}}
 <div class="bildreihe" aria-hidden="true">
           <svg viewBox="0 0 48 48"><use href="/grafiken.svg#makeup"/></svg>
           <svg viewBox="0 0 48 48"><use href="/grafiken.svg#haare"/></svg>
@@ -34,3 +36,4 @@ nextLabel: "Weiter: Farbe im Alltag"
             <span class="nachweis">Foto: Patricia Valfer, Pexels</span>
           </figcaption>
         </figure>
+{{< /raw >}}

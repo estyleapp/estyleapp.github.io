@@ -8,6 +8,8 @@ weight: 90
 next: "themen/weg"
 nextLabel: "Weiter: So läuft dein Farbpass"
 ---
+
+{{< raw >}}
 <svg class="bild" viewBox="0 0 220 160" aria-hidden="true"><use href="/grafiken.svg#mappe"/></svg>
 
         <h2>EStyle rät nicht.</h2>
@@ -21,3 +23,4 @@ nextLabel: "Weiter: So läuft dein Farbpass"
         <h2>Deine Aufnahmen.</h2>
         <p>In der App gibst du zuerst deine Einwilligung. Deine Aufnahmen bleiben, bis du sie löschst. EStyle löscht sie nicht von selbst, damit du das Ergebnis später nachvollziehen kannst.</p>
         <p>EStyle nutzt die Bilder nicht, um dich zu identifizieren. Gespeichert wird, was der Farbpass braucht, und du erfährst, wozu.</p>
+{{< /raw >}}

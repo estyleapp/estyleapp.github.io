@@ -8,6 +8,8 @@ weight: 20
 next: "themen/farbraum"
 nextLabel: "Weiter: Farbe in vier Dimensionen"
 ---
+
+{{< raw >}}
 <svg class="bild" viewBox="0 0 220 150" aria-hidden="true"><use href="/grafiken.svg#erkennen"/></svg>
 
         <h2>Vier Stellen, jede für sich.</h2>
@@ -24,3 +26,4 @@ nextLabel: "Weiter: Farbe in vier Dimensionen"
 
         <h2>Nicht ein Ton.</h2>
         <p>EStyle misst nicht einen Ton. Jede Stelle trägt ein Farbspektrum. Am Auge sind das die Anteile der Iris. Wie diese Töne im Farbraum liegen, steht bei den vier Dimensionen.</p>
+{{< /raw >}}

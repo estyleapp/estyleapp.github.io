@@ -8,6 +8,8 @@ weight: 40
 next: "themen/farblogik"
 nextLabel: "Weiter: Warum eine Farbe passt"
 ---
+
+{{< raw >}}
 <svg class="bild" viewBox="0 0 220 150" aria-hidden="true"><use href="/grafiken.svg#aufnehmen"/></svg>
 
         <h2>Tageslicht.</h2>
@@ -24,3 +26,4 @@ nextLabel: "Weiter: Warum eine Farbe passt"
 
         <h2>Wenn das Bild nicht trägt.</h2>
         <p>Schatten, ein Lichtstich, Unschärfe, Make-up oder ein Filter senken die Sicherheit. EStyle liefert dann kein unsicheres Ergebnis. Du bekommst den Hinweis, die Aufnahme zu wiederholen oder eine fachliche Prüfung zu nutzen.</p>
+{{< /raw >}}

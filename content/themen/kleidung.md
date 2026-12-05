@@ -8,6 +8,8 @@ weight: 60
 next: "themen/styling"
 nextLabel: "Weiter: Make-up, Haare und Schmuck"
 ---
+
+{{< raw >}}
 <svg class="bild" viewBox="0 0 336 40" aria-hidden="true"><use href="/grafiken.svg#reihe"/></svg>
 
         <h2>Kraftfarben.</h2>
@@ -24,3 +26,4 @@ nextLabel: "Weiter: Make-up, Haare und Schmuck"
 
         <h2>Grund und Einsatz.</h2>
         <p>Unter jeder Farbe liest du, warum sie passt, und wofür sie steht. Der Einsatz sagt, wo du sie trägst. Die Worte darunter sind gängige Assoziationen, keine Messung.</p>
+{{< /raw >}}
